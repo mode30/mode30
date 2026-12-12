@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**mode30/mode30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Mode
 
-Here are some ideas to get you started:
+Backend developer working in **Go**. Outside work I build and learn interpreters,compilers and programming language theory and
+low-level projects in **Rust**, with **Python** on the side.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+## What I'm working on
+
+- **Simian**: a Monkey interpreter in Rust (lexer done, parser in progress)
+- **Rexer**: the Rust lexer Simian is built on
+- **Monkey in Python**: the same interpreter in Python, with extra features
+
+## Projects
+
+| Project | Language | What it shows |
+| --- | --- | --- |
+| [Rexer](https://github.com/mode30/Rexer) | Rust | Lexer, REPL, table-driven tests, CI |
+| [BankApp](https://github.com/mode30/BankApp) | Go | CLI app, package layout, error handling |
+| [LED_6](https://github.com/mode30/LED_6) | C | Embedded firmware on an STM32F407 |
+
+## Tools
+
+Go · Rust · Python · C · PostgreSQL · Git · Linux (Hyprland/Omarchy)
+
+## Currently learning
+
+Pratt parsing and tree-walking evaluators, Rust ownership in larger
+codebases, and backend APIs with FastAPI and Postgres.
 -->
