@@ -24,6 +24,5 @@ Go · Rust · Python · C · PostgreSQL · Git · Linux (Hyprland/Omarchy)
 
 ## Currently learning
 
-Pratt parsing and tree-walking evaluators, Rust ownership in larger
+Top down specifically Pratt parsing and tree-walking evaluators With plans to pick up bottom up for another project while focusing on Rust ownership in larger
 codebases, and backend APIs with FastAPI and Postgres.
--->
